@@ -1,0 +1,3 @@
+org.springframework.boot.autoconfigure.EnableAutoConfiguration=\
+  com.hirisun.hcop.starter.kafka.config.KafkaAssemblyAutoConfiguration,\
+  com.hirisun.hcop.starter.kafka.config.KafkaTopicConfig

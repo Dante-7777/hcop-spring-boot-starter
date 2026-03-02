@@ -1,0 +1,3 @@
+org.springframework.boot.autoconfigure.EnableAutoConfiguration=\
+  com.hirisun.hcop.starter.redis.config.RedisAssemblyConfiguration,\
+  com.hirisun.hcop.starter.redis.config.RedissonConfiguration

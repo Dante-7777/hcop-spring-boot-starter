@@ -1,0 +1,2 @@
+org.springframework.boot.autoconfigure.EnableAutoConfiguration=\
+com.hirisun.hcop.starter.mongo.config.MongoAssemblyConfiguration
